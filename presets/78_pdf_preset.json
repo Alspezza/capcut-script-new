@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "audio_rules": [
+    {
+      "sound": "px_descent-whoosh-long-cinematic-sound-effect-405921.wav",
+      "action": "set",
+      "db": -20.0,
+      "enabled": true,
+      "note": "PDF стр. 1: -20 дБ, стр. 3: -17.5 дБ. Выбран вариант -20 дБ."
+    },
+    {
+      "sound": "px_whoosh-deep-short-513923.wav",
+      "action": "set",
+      "db": -13.0,
+      "enabled": true,
+      "note": "PDF стр. 1."
+    },
+    {
+      "sound": "px_deep-swoosh-383771.wav",
+      "action": "set",
+      "db": -15.0,
+      "enabled": true,
+      "note": "PDF стр. 1."
+    },
+    {
+      "sound": "px_whoosh-short-realistic-379079.wav",
+      "action": "set",
+      "db": -17.0,
+      "enabled": true,
+      "note": "PDF стр. 1."
+    },
+    {
+      "sound": "lib_snapshot_px_camera-flash-2-494028_1_45.wav",
+      "action": "set",
+      "db": -10.0,
+      "enabled": true,
+      "note": "PDF стр. 1 (пятый пункт, картинка перешла на стр. 2)."
+    },
+    {
+      "sound": "lib_type_px_oldfashioned-typewriter-20367_0_60.wav",
+      "action": "set",
+      "db": -1.0,
+      "enabled": true,
+      "note": "PDF стр. 2. Применяется и к вариантам _0_87 и т.п."
+    },
+    {
+      "sound": "lib_type_px_keyboard-typing-sound-effect-335503_0_60.wav",
+      "action": "set",
+      "db": -4.0,
+      "enabled": true,
+      "note": "PDF стр. 2. Применяется и к вариантам _0_114, _0_133 и т.п."
+    },
+    {
+      "sound": "px_whoosh-bright-panning-6-620360.wav",
+      "action": "set",
+      "db": -22.0,
+      "enabled": true,
+      "note": "PDF стр. 2: -22 дБ, стр. 3: -23 дБ. Выбран вариант -22 дБ."
+    },
+    {
+      "sound": "px_simple-whoosh-03-433005.wav",
+      "action": "set",
+      "db": -18.5,
+      "enabled": true,
+      "note": "PDF стр. 2."
+    },
+    {
+      "sound": "px_cinematic-bass-boom-free-370400.wav",
+      "action": "set",
+      "db": -10.0,
+      "enabled": true,
+      "note": "PDF стр. 3."
+    },
+    {
+      "sound": "px_ui-click-43196.wav",
+      "action": "delete",
+      "db": null,
+      "enabled": true,
+      "note": "PDF стр. 3: «Такие удалять» — клипы будут удалены из таймлайна."
+    }
+  ],
+  "scale_rules": [
+    {
+      "name": "HUD-футаж (hud_/hub_)",
+      "type": "regex",
+      "pattern": "(?:^|[^a-z0-9])(?:hud|hub)[ _\\-]?\\d+",
+      "percent": 125.0,
+      "enabled": true
+    }
+  ]
+}
